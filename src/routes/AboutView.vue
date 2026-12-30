@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import Separator from "@/components/Separator.vue";
+
 
 const responsibilityGroups = [
   {
@@ -71,7 +71,7 @@ const handoffSteps = [
       </div>
     </section>
 
-    <Separator color="#161616" background-color="#ffffff"/>
+
 
     <section id="s2-1-3" class="section work-section" aria-labelledby="work-title">
       <div class="container">
@@ -89,7 +89,7 @@ const handoffSteps = [
       </div>
     </section>
 
-    <Separator color="#ffffff" background-color="#161616"/>
+
 
     <section id="s2-1-2" class="section history-section" aria-labelledby="history-title">
       <div class="container history-grid">
@@ -145,7 +145,7 @@ const handoffSteps = [
       </div>
     </section>
 
-    <Separator color="#161616" background-color="#ffffff"/>
+
 
     <section id="s2-3" class="section join-section" aria-labelledby="join-title">
       <div class="container join-row">
